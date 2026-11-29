@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-11-29T01:39:38.368Z",
+   "actualizado": "2026-11-29T02:43:06.942Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -18,40 +18,40 @@
          "pos": 1,
          "equipo": "Atlético Nacional",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
-         "pj": 2,
+         "pj": 3,
          "g": 1,
-         "e": 1,
+         "e": 2,
          "p": 0,
-         "gf": 3,
-         "gc": 1,
+         "gf": 4,
+         "gc": 2,
          "dg": 2,
-         "pts": 4,
+         "pts": 5,
          "racha": [
-          "e",
           "g",
           "e",
           "e",
-          "g"
+          "g",
+          "e"
          ]
         },
         {
          "pos": 2,
          "equipo": "Independiente Santa Fe",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-         "pj": 2,
+         "pj": 3,
          "g": 1,
-         "e": 0,
+         "e": 1,
          "p": 1,
-         "gf": 3,
-         "gc": 1,
+         "gf": 4,
+         "gc": 2,
          "dg": 2,
-         "pts": 3,
+         "pts": 4,
          "racha": [
-          "p",
           "g",
           "g",
           "p",
-          "g"
+          "g",
+          "e"
          ]
         },
         {
@@ -193,20 +193,20 @@
          "pos": 1,
          "equipo": "Atlético Nacional",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
-         "pj": 46,
+         "pj": 47,
          "g": 31,
-         "e": 6,
+         "e": 7,
          "p": 9,
-         "gf": 90,
-         "gc": 40,
+         "gf": 91,
+         "gc": 41,
          "dg": 50,
-         "pts": 99,
+         "pts": 100,
          "racha": [
-          "e",
           "g",
           "e",
           "e",
-          "g"
+          "g",
+          "e"
          ]
         },
         {
@@ -233,20 +233,20 @@
          "pos": 3,
          "equipo": "Independiente Santa Fe",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-         "pj": 44,
+         "pj": 45,
          "g": 19,
-         "e": 15,
+         "e": 16,
          "p": 10,
-         "gf": 68,
-         "gc": 43,
+         "gf": 69,
+         "gc": 44,
          "dg": 25,
-         "pts": 72,
+         "pts": 73,
          "racha": [
-          "p",
           "g",
           "g",
           "p",
-          "g"
+          "g",
+          "e"
          ]
         },
         {
@@ -1606,7 +1606,7 @@
    "id": "femenina",
    "competicion": "Liga Femenina 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-11-28T23:36:40.136Z",
+   "actualizado": "2026-11-29T02:43:13.958Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1691,18 +1691,18 @@
        "pos": 3
       },
       {
-       "jugador": "Ysaura Viso",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
-       "goles": 10,
-       "pos": 5
-      },
-      {
        "jugador": "Genesis Florez",
        "equipo": "América de Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e5bc9bf5-a2a8-4aa1-8097-765155ca27bb",
+       "goles": 10,
+       "pos": 5
+      },
+      {
+       "jugador": "Ysaura Viso",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
        "goles": 10,
        "pos": 5
       },
@@ -1723,18 +1723,18 @@
        "pos": 8
       },
       {
-       "jugador": "Luiza Montaño",
-       "equipo": "Internacional F.C. de Palmira",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
-       "goles": 7,
-       "pos": 9
-      },
-      {
        "jugador": "Melanin Aponza",
        "equipo": "Deportivo Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/02d6c9ca-e706-4398-8b36-ecb363a21bde",
+       "goles": 7,
+       "pos": 9
+      },
+      {
+       "jugador": "Luiza Montaño",
+       "equipo": "Internacional F.C. de Palmira",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
        "goles": 7,
        "pos": 9
       }
