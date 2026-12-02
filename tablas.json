@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-02T02:28:58.243Z",
+   "actualizado": "2026-12-02T03:50:22.335Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -101,42 +101,42 @@
        "filas": [
         {
          "pos": 1,
-         "equipo": "América de Cali",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-         "pj": 3,
-         "g": 1,
+         "equipo": "Millonarios F.C.",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
+         "pj": 4,
+         "g": 2,
          "e": 2,
          "p": 0,
-         "gf": 4,
-         "gc": 3,
-         "dg": 1,
-         "pts": 5,
+         "gf": 5,
+         "gc": 1,
+         "dg": 4,
+         "pts": 8,
          "racha": [
-          "e",
           "g",
           "e",
           "g",
-          "e"
+          "e",
+          "g"
          ]
         },
         {
          "pos": 2,
-         "equipo": "Millonarios F.C.",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
-         "pj": 3,
+         "equipo": "América de Cali",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+         "pj": 4,
          "g": 1,
          "e": 2,
-         "p": 0,
+         "p": 1,
          "gf": 4,
-         "gc": 1,
-         "dg": 3,
+         "gc": 4,
+         "dg": 0,
          "pts": 5,
          "racha": [
-          "p",
           "g",
           "e",
           "g",
-          "e"
+          "e",
+          "p"
          ]
         },
         {
@@ -213,20 +213,20 @@
          "pos": 2,
          "equipo": "América de Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-         "pj": 43,
+         "pj": 44,
          "g": 21,
          "e": 12,
-         "p": 10,
+         "p": 11,
          "gf": 61,
-         "gc": 38,
-         "dg": 23,
+         "gc": 39,
+         "dg": 22,
          "pts": 75,
          "racha": [
-          "e",
           "g",
           "e",
           "g",
-          "e"
+          "e",
+          "p"
          ]
         },
         {
@@ -271,6 +271,26 @@
         },
         {
          "pos": 5,
+         "equipo": "Millonarios F.C.",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
+         "pj": 42,
+         "g": 16,
+         "e": 16,
+         "p": 10,
+         "gf": 63,
+         "gc": 40,
+         "dg": 23,
+         "pts": 64,
+         "racha": [
+          "g",
+          "e",
+          "g",
+          "e",
+          "g"
+         ]
+        },
+        {
+         "pos": 6,
          "equipo": "Deportivo Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
          "pj": 42,
@@ -290,7 +310,7 @@
          ]
         },
         {
-         "pos": 6,
+         "pos": 7,
          "equipo": "Deportes Tolima",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0013_DEPORTES-TOLIMA-FONDO-OSCURO-5.png",
          "pj": 42,
@@ -310,7 +330,7 @@
          ]
         },
         {
-         "pos": 7,
+         "pos": 8,
          "equipo": "Independiente Medellín",
          "logo": "https://dimayor.com.co/wp-content/uploads/2026/06/dim-nuevop.png",
          "pj": 41,
@@ -330,7 +350,7 @@
          ]
         },
         {
-         "pos": 8,
+         "pos": 9,
          "equipo": "Atlético Bucaramanga",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
          "pj": 42,
@@ -350,7 +370,7 @@
          ]
         },
         {
-         "pos": 9,
+         "pos": 10,
          "equipo": "Once Caldas DAF",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0001_ONCE-CALDAS-DAF-5.png",
          "pj": 43,
@@ -367,26 +387,6 @@
           "e",
           "p",
           "p"
-         ]
-        },
-        {
-         "pos": 10,
-         "equipo": "Millonarios F.C.",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
-         "pj": 41,
-         "g": 15,
-         "e": 16,
-         "p": 10,
-         "gf": 62,
-         "gc": 40,
-         "dg": 22,
-         "pts": 61,
-         "racha": [
-          "p",
-          "g",
-          "e",
-          "g",
-          "e"
          ]
         },
         {
