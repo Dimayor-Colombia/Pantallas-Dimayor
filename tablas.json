@@ -1399,7 +1399,7 @@
    "id": "femenina",
    "competicion": "Liga Femenina 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-02T12:53:19.330Z",
+   "actualizado": "2026-12-02T16:54:36.575Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1484,18 +1484,18 @@
        "pos": 3
       },
       {
-       "jugador": "Ysaura Viso",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
-       "goles": 10,
-       "pos": 5
-      },
-      {
        "jugador": "Genesis Florez",
        "equipo": "América de Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e5bc9bf5-a2a8-4aa1-8097-765155ca27bb",
+       "goles": 10,
+       "pos": 5
+      },
+      {
+       "jugador": "Ysaura Viso",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
        "goles": 10,
        "pos": 5
       },
@@ -1516,18 +1516,18 @@
        "pos": 8
       },
       {
-       "jugador": "Luiza Montaño",
-       "equipo": "Internacional F.C. de Palmira",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
-       "goles": 7,
-       "pos": 9
-      },
-      {
        "jugador": "Melanin Aponza",
        "equipo": "Deportivo Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/02d6c9ca-e706-4398-8b36-ecb363a21bde",
+       "goles": 7,
+       "pos": 9
+      },
+      {
+       "jugador": "Luiza Montaño",
+       "equipo": "Internacional F.C. de Palmira",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
        "goles": 7,
        "pos": 9
       }
@@ -1540,7 +1540,7 @@
    "id": "copa",
    "competicion": "Copa Betplay Dimayor 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-02T13:53:45.026Z",
+   "actualizado": "2026-12-02T16:54:38.886Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1633,6 +1633,30 @@
      "tipo": "goleadores",
      "filas": [
       {
+       "jugador": "Tomas Angel",
+       "equipo": "América de Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/56acd804-9421-4b6c-8c40-ed16661f0656",
+       "goles": 3,
+       "pos": 1
+      },
+      {
+       "jugador": "Jorge Cabezas",
+       "equipo": "Deportes Tolima",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0013_DEPORTES-TOLIMA-FONDO-OSCURO-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/08ac881a-5598-4f5f-a73a-67921d275f06",
+       "goles": 3,
+       "pos": 1
+      },
+      {
+       "jugador": "Darwin Lopez",
+       "equipo": "Jaguares F.C.",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0012_JAGUARES-FC-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e2bc2034-ac08-4593-bff8-37e50f390579",
+       "goles": 3,
+       "pos": 1
+      },
+      {
        "jugador": "Jose Lloreda",
        "equipo": "Deportes Quindío",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0014_DEPORTES-QUINDIO-5.png",
@@ -1649,26 +1673,10 @@
        "pos": 1
       },
       {
-       "jugador": "Jorge Cabezas",
-       "equipo": "Deportes Tolima",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0013_DEPORTES-TOLIMA-FONDO-OSCURO-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/08ac881a-5598-4f5f-a73a-67921d275f06",
-       "goles": 3,
-       "pos": 1
-      },
-      {
        "jugador": "Leonardo Castro",
        "equipo": "Millonarios F.C.",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/cf762ceb-39a4-41c2-b8c6-9f13f8205639",
-       "goles": 3,
-       "pos": 1
-      },
-      {
-       "jugador": "Darwin Lopez",
-       "equipo": "Jaguares F.C.",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0012_JAGUARES-FC-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e2bc2034-ac08-4593-bff8-37e50f390579",
        "goles": 3,
        "pos": 1
       },
@@ -1701,14 +1709,6 @@
        "equipo": "Alianza Valledupar F.C.",
        "logo": "https://dimayor.com.co/wp-content/uploads/2026/01/Alianza-fx-4.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/ac3f917a-01a1-4a2d-9e6f-2d93151f48f5",
-       "goles": 3,
-       "pos": 1
-      },
-      {
-       "jugador": "Tomas Angel",
-       "equipo": "América de Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/56acd804-9421-4b6c-8c40-ed16661f0656",
        "goles": 3,
        "pos": 1
       }
