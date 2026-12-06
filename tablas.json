@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-05T14:54:44.931Z",
+   "actualizado": "2026-12-06T08:23:19.146Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -103,80 +103,80 @@
          "pos": 1,
          "equipo": "Millonarios F.C.",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
-         "pj": 4,
+         "pj": 5,
          "g": 2,
          "e": 2,
-         "p": 0,
+         "p": 1,
          "gf": 5,
-         "gc": 1,
-         "dg": 4,
+         "gc": 2,
+         "dg": 3,
          "pts": 8,
          "racha": [
-          "g",
           "e",
           "g",
           "e",
-          "g"
-         ]
-        },
-        {
-         "pos": 2,
-         "equipo": "América de Cali",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-         "pj": 4,
-         "g": 1,
-         "e": 2,
-         "p": 1,
-         "gf": 4,
-         "gc": 4,
-         "dg": 0,
-         "pts": 5,
-         "racha": [
           "g",
-          "e",
-          "g",
-          "e",
           "p"
          ]
         },
         {
-         "pos": 3,
+         "pos": 2,
          "equipo": "Atlético Bucaramanga",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
-         "pj": 4,
-         "g": 1,
+         "pj": 5,
+         "g": 2,
          "e": 2,
          "p": 1,
-         "gf": 8,
+         "gf": 9,
          "gc": 8,
-         "dg": 0,
-         "pts": 5,
+         "dg": 1,
+         "pts": 8,
          "racha": [
-          "g",
           "e",
           "p",
           "e",
+          "g",
           "g"
+         ]
+        },
+        {
+         "pos": 3,
+         "equipo": "América de Cali",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+         "pj": 5,
+         "g": 1,
+         "e": 3,
+         "p": 1,
+         "gf": 6,
+         "gc": 6,
+         "dg": 0,
+         "pts": 6,
+         "racha": [
+          "e",
+          "g",
+          "e",
+          "p",
+          "e"
          ]
         },
         {
          "pos": 4,
          "equipo": "Deportivo Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
-         "pj": 4,
+         "pj": 5,
          "g": 0,
-         "e": 2,
+         "e": 3,
          "p": 2,
-         "gf": 3,
-         "gc": 7,
+         "gf": 5,
+         "gc": 9,
          "dg": -4,
-         "pts": 2,
+         "pts": 3,
          "racha": [
-          "e",
           "e",
           "p",
           "e",
-          "p"
+          "p",
+          "e"
          ]
         }
        ]
@@ -213,20 +213,20 @@
          "pos": 2,
          "equipo": "América de Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-         "pj": 44,
+         "pj": 45,
          "g": 21,
-         "e": 12,
+         "e": 13,
          "p": 11,
-         "gf": 61,
-         "gc": 39,
+         "gf": 63,
+         "gc": 41,
          "dg": 22,
-         "pts": 75,
+         "pts": 76,
          "racha": [
-          "g",
           "e",
           "g",
           "e",
-          "p"
+          "p",
+          "e"
          ]
         },
         {
@@ -251,6 +251,26 @@
         },
         {
          "pos": 4,
+         "equipo": "Atlético Bucaramanga",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
+         "pj": 43,
+         "g": 16,
+         "e": 18,
+         "p": 9,
+         "gf": 66,
+         "gc": 45,
+         "dg": 21,
+         "pts": 66,
+         "racha": [
+          "e",
+          "p",
+          "e",
+          "g",
+          "g"
+         ]
+        },
+        {
+         "pos": 5,
          "equipo": "Junior F.C.",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/ESCUDO-JUNIOR-SIN-ESTRELLAS-5.png",
          "pj": 44,
@@ -270,7 +290,7 @@
          ]
         },
         {
-         "pos": 5,
+         "pos": 6,
          "equipo": "Once Caldas DAF",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0001_ONCE-CALDAS-DAF-5.png",
          "pj": 44,
@@ -290,47 +310,47 @@
          ]
         },
         {
-         "pos": 6,
-         "equipo": "Millonarios F.C.",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
-         "pj": 42,
-         "g": 16,
-         "e": 16,
-         "p": 10,
-         "gf": 63,
-         "gc": 40,
-         "dg": 23,
-         "pts": 64,
-         "racha": [
-          "g",
-          "e",
-          "g",
-          "e",
-          "g"
-         ]
-        },
-        {
          "pos": 7,
          "equipo": "Deportivo Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
-         "pj": 42,
+         "pj": 43,
          "g": 16,
-         "e": 16,
+         "e": 17,
          "p": 10,
-         "gf": 51,
-         "gc": 35,
+         "gf": 53,
+         "gc": 37,
          "dg": 16,
-         "pts": 64,
+         "pts": 65,
          "racha": [
-          "e",
           "e",
           "p",
           "e",
-          "p"
+          "p",
+          "e"
          ]
         },
         {
          "pos": 8,
+         "equipo": "Millonarios F.C.",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
+         "pj": 43,
+         "g": 16,
+         "e": 16,
+         "p": 11,
+         "gf": 63,
+         "gc": 41,
+         "dg": 22,
+         "pts": 64,
+         "racha": [
+          "e",
+          "g",
+          "e",
+          "g",
+          "p"
+         ]
+        },
+        {
+         "pos": 9,
          "equipo": "Deportes Tolima",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0013_DEPORTES-TOLIMA-FONDO-OSCURO-5.png",
          "pj": 42,
@@ -350,7 +370,7 @@
          ]
         },
         {
-         "pos": 9,
+         "pos": 10,
          "equipo": "Independiente Medellín",
          "logo": "https://dimayor.com.co/wp-content/uploads/2026/06/dim-nuevop.png",
          "pj": 42,
@@ -367,26 +387,6 @@
           "p",
           "g",
           "p"
-         ]
-        },
-        {
-         "pos": 10,
-         "equipo": "Atlético Bucaramanga",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
-         "pj": 42,
-         "g": 15,
-         "e": 18,
-         "p": 9,
-         "gf": 65,
-         "gc": 45,
-         "dg": 20,
-         "pts": 63,
-         "racha": [
-          "g",
-          "e",
-          "p",
-          "e",
-          "g"
          ]
         },
         {
@@ -1051,7 +1051,7 @@
        "equipo": "Atlético Bucaramanga",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/08b2d7e8-bc76-4672-a527-4f20437bf6c0",
-       "goles": 11,
+       "goles": 12,
        "pos": 1
       },
       {
@@ -1060,7 +1060,7 @@
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/3b49b4b6-de05-4785-a8a6-42f1bee39948",
        "goles": 11,
-       "pos": 1
+       "pos": 2
       },
       {
        "jugador": "Yeison Guzman",
