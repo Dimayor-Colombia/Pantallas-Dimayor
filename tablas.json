@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-06T16:25:52.838Z",
+   "actualizado": "2026-12-06T17:26:12.277Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -1055,20 +1055,20 @@
        "pos": 1
       },
       {
+       "jugador": "Yeison Guzman",
+       "equipo": "América de Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/9d7d67dc-3eb0-4fd2-a935-6fba1363039a",
+       "goles": 11,
+       "pos": 2
+      },
+      {
        "jugador": "Emerson Batalla",
        "equipo": "Atlético Bucaramanga",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/3b49b4b6-de05-4785-a8a6-42f1bee39948",
        "goles": 11,
        "pos": 2
-      },
-      {
-       "jugador": "Yeison Guzman",
-       "equipo": "América de Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/9d7d67dc-3eb0-4fd2-a935-6fba1363039a",
-       "goles": 10,
-       "pos": 3
       },
       {
        "jugador": "Alfredo Morelos",
@@ -1747,7 +1747,7 @@
    "id": "superliga",
    "competicion": "Super LIga Betplay 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-06T15:25:43.279Z",
+   "actualizado": "2026-12-06T17:26:21.656Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1808,18 +1808,18 @@
        "pos": 1
       },
       {
-       "jugador": "Lautaro Bustos",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/fc731dba-069e-4108-82e0-5ee68cd727ae",
-       "goles": 1,
-       "pos": 2
-      },
-      {
        "jugador": "Teofilo Gutierrez",
        "equipo": "Junior F.C.",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/ESCUDO-JUNIOR-SIN-ESTRELLAS-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/936f6631-c1f9-47b6-a0a5-8d844103a17b",
+       "goles": 1,
+       "pos": 2
+      },
+      {
+       "jugador": "Lautaro Bustos",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/fc731dba-069e-4108-82e0-5ee68cd727ae",
        "goles": 1,
        "pos": 2
       },
