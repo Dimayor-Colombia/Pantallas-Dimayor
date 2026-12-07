@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-06T21:27:23.132Z",
+   "actualizado": "2026-12-07T02:12:13.862Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -16,82 +16,82 @@
        "filas": [
         {
          "pos": 1,
-         "equipo": "Atlético Nacional",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
-         "pj": 4,
-         "g": 1,
-         "e": 3,
-         "p": 0,
-         "gf": 5,
-         "gc": 3,
-         "dg": 2,
-         "pts": 6,
+         "equipo": "Independiente Medellín",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2026/06/dim-nuevop.png",
+         "pj": 5,
+         "g": 3,
+         "e": 0,
+         "p": 2,
+         "gf": 6,
+         "gc": 5,
+         "dg": 1,
+         "pts": 9,
          "racha": [
-          "e",
-          "e",
           "g",
-          "e",
-          "e"
+          "p",
+          "g",
+          "p",
+          "g"
          ]
         },
         {
          "pos": 2,
-         "equipo": "Independiente Medellín",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2026/06/dim-nuevop.png",
-         "pj": 4,
+         "equipo": "Independiente Santa Fe",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+         "pj": 5,
          "g": 2,
-         "e": 0,
-         "p": 2,
-         "gf": 4,
-         "gc": 5,
-         "dg": -1,
-         "pts": 6,
+         "e": 2,
+         "p": 1,
+         "gf": 6,
+         "gc": 3,
+         "dg": 3,
+         "pts": 8,
          "racha": [
-          "g",
-          "g",
           "p",
           "g",
-          "p"
+          "e",
+          "e",
+          "g"
          ]
         },
         {
          "pos": 3,
-         "equipo": "Independiente Santa Fe",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-         "pj": 4,
+         "equipo": "Atlético Nacional",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
+         "pj": 5,
          "g": 1,
-         "e": 2,
+         "e": 3,
          "p": 1,
          "gf": 5,
-         "gc": 3,
-         "dg": 2,
-         "pts": 5,
+         "gc": 5,
+         "dg": 0,
+         "pts": 6,
          "racha": [
-          "g",
-          "p",
+          "e",
           "g",
           "e",
-          "e"
+          "e",
+          "p"
          ]
         },
         {
          "pos": 4,
          "equipo": "Once Caldas DAF",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0001_ONCE-CALDAS-DAF-5.png",
-         "pj": 4,
+         "pj": 5,
          "g": 1,
          "e": 1,
-         "p": 2,
+         "p": 3,
          "gf": 2,
-         "gc": 5,
-         "dg": -3,
+         "gc": 6,
+         "dg": -4,
          "pts": 4,
          "racha": [
           "e",
-          "e",
           "p",
           "p",
-          "g"
+          "g",
+          "p"
          ]
         }
        ]
@@ -193,24 +193,44 @@
          "pos": 1,
          "equipo": "Atlético Nacional",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
-         "pj": 48,
+         "pj": 49,
          "g": 31,
          "e": 8,
-         "p": 9,
+         "p": 10,
          "gf": 92,
-         "gc": 42,
-         "dg": 50,
+         "gc": 44,
+         "dg": 48,
          "pts": 101,
          "racha": [
           "e",
-          "e",
           "g",
           "e",
-          "e"
+          "e",
+          "p"
          ]
         },
         {
          "pos": 2,
+         "equipo": "Independiente Santa Fe",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+         "pj": 47,
+         "g": 20,
+         "e": 17,
+         "p": 10,
+         "gf": 71,
+         "gc": 45,
+         "dg": 26,
+         "pts": 77,
+         "racha": [
+          "p",
+          "g",
+          "e",
+          "e",
+          "g"
+         ]
+        },
+        {
+         "pos": 3,
          "equipo": "América de Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
          "pj": 45,
@@ -230,27 +250,27 @@
          ]
         },
         {
-         "pos": 3,
-         "equipo": "Independiente Santa Fe",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-         "pj": 46,
-         "g": 19,
-         "e": 17,
-         "p": 10,
-         "gf": 70,
-         "gc": 45,
-         "dg": 25,
-         "pts": 74,
+         "pos": 4,
+         "equipo": "Independiente Medellín",
+         "logo": "https://dimayor.com.co/wp-content/uploads/2026/06/dim-nuevop.png",
+         "pj": 43,
+         "g": 20,
+         "e": 7,
+         "p": 16,
+         "gf": 61,
+         "gc": 54,
+         "dg": 7,
+         "pts": 67,
          "racha": [
           "g",
           "p",
           "g",
-          "e",
-          "e"
+          "p",
+          "g"
          ]
         },
         {
-         "pos": 4,
+         "pos": 5,
          "equipo": "Atlético Bucaramanga",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0016_ATLETICO-BUCARAMANGA-5.png",
          "pj": 43,
@@ -270,7 +290,7 @@
          ]
         },
         {
-         "pos": 5,
+         "pos": 6,
          "equipo": "Junior F.C.",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/ESCUDO-JUNIOR-SIN-ESTRELLAS-5.png",
          "pj": 44,
@@ -290,27 +310,27 @@
          ]
         },
         {
-         "pos": 6,
+         "pos": 7,
          "equipo": "Once Caldas DAF",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0001_ONCE-CALDAS-DAF-5.png",
-         "pj": 44,
+         "pj": 45,
          "g": 16,
          "e": 18,
-         "p": 10,
+         "p": 11,
          "gf": 58,
-         "gc": 49,
-         "dg": 9,
+         "gc": 50,
+         "dg": 8,
          "pts": 66,
          "racha": [
           "e",
-          "e",
           "p",
           "p",
-          "g"
+          "g",
+          "p"
          ]
         },
         {
-         "pos": 7,
+         "pos": 8,
          "equipo": "Deportivo Cali",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
          "pj": 43,
@@ -330,7 +350,7 @@
          ]
         },
         {
-         "pos": 8,
+         "pos": 9,
          "equipo": "Millonarios F.C.",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0002_MILLONARIOS-FC-5.png",
          "pj": 43,
@@ -350,7 +370,7 @@
          ]
         },
         {
-         "pos": 9,
+         "pos": 10,
          "equipo": "Deportes Tolima",
          "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0013_DEPORTES-TOLIMA-FONDO-OSCURO-5.png",
          "pj": 42,
@@ -367,26 +387,6 @@
           "g",
           "g",
           "e"
-         ]
-        },
-        {
-         "pos": 10,
-         "equipo": "Independiente Medellín",
-         "logo": "https://dimayor.com.co/wp-content/uploads/2026/06/dim-nuevop.png",
-         "pj": 42,
-         "g": 19,
-         "e": 7,
-         "p": 16,
-         "gf": 59,
-         "gc": 54,
-         "dg": 5,
-         "pts": 64,
-         "racha": [
-          "g",
-          "g",
-          "p",
-          "g",
-          "p"
          ]
         },
         {
@@ -1425,7 +1425,7 @@
    "id": "femenina",
    "competicion": "Liga Femenina 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-06T21:27:28.479Z",
+   "actualizado": "2026-12-07T02:12:19.620Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1510,18 +1510,18 @@
        "pos": 3
       },
       {
-       "jugador": "Ysaura Viso",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
-       "goles": 10,
-       "pos": 5
-      },
-      {
        "jugador": "Genesis Florez",
        "equipo": "América de Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e5bc9bf5-a2a8-4aa1-8097-765155ca27bb",
+       "goles": 10,
+       "pos": 5
+      },
+      {
+       "jugador": "Ysaura Viso",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
        "goles": 10,
        "pos": 5
       },
@@ -1542,18 +1542,18 @@
        "pos": 8
       },
       {
-       "jugador": "Luiza Montaño",
-       "equipo": "Internacional F.C. de Palmira",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
-       "goles": 7,
-       "pos": 9
-      },
-      {
        "jugador": "Melanin Aponza",
        "equipo": "Deportivo Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/02d6c9ca-e706-4398-8b36-ecb363a21bde",
+       "goles": 7,
+       "pos": 9
+      },
+      {
+       "jugador": "Luiza Montaño",
+       "equipo": "Internacional F.C. de Palmira",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
        "goles": 7,
        "pos": 9
       }
@@ -1566,7 +1566,7 @@
    "id": "copa",
    "competicion": "Copa Betplay Dimayor 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-06T21:27:31.000Z",
+   "actualizado": "2026-12-07T02:12:22.262Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1659,18 +1659,10 @@
      "tipo": "goleadores",
      "filas": [
       {
-       "jugador": "Jose Lloreda",
-       "equipo": "Deportes Quindío",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0014_DEPORTES-QUINDIO-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/eadc71fa-0979-445b-8fce-b088faa6139a",
-       "goles": 3,
-       "pos": 1
-      },
-      {
-       "jugador": "Jonathan Perlaza",
-       "equipo": "Deportivo Pasto",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/IMG_7724.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/ee0e44e7-aed6-4d00-82cc-462561adf3d0",
+       "jugador": "Tomas Angel",
+       "equipo": "América de Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/56acd804-9421-4b6c-8c40-ed16661f0656",
        "goles": 3,
        "pos": 1
       },
@@ -1691,34 +1683,18 @@
        "pos": 1
       },
       {
+       "jugador": "Jose Lloreda",
+       "equipo": "Deportes Quindío",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0014_DEPORTES-QUINDIO-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/eadc71fa-0979-445b-8fce-b088faa6139a",
+       "goles": 3,
+       "pos": 1
+      },
+      {
        "jugador": "Darwin Lopez",
        "equipo": "Jaguares F.C.",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0012_JAGUARES-FC-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e2bc2034-ac08-4593-bff8-37e50f390579",
-       "goles": 3,
-       "pos": 1
-      },
-      {
-       "jugador": "Jairo Molina",
-       "equipo": "Boyacá Chicó F.C.",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0014_BOYACA-CHICO-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/5ee9336d-7039-4563-ac69-4ef13ff44193",
-       "goles": 3,
-       "pos": 1
-      },
-      {
-       "jugador": "Pablo Urrutia",
-       "equipo": "Boca Juniors de Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0001_BOCA-JUNIORS-DE-CALI-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/77dc9178-e236-41ac-8f58-1ff05e067301",
-       "goles": 3,
-       "pos": 1
-      },
-      {
-       "jugador": "Jhon Vasquez",
-       "equipo": "Llaneros F.C.",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0003_LLANEROS-FC-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/a5fcd1c5-38b8-42c5-b0af-868fbcfb2565",
        "goles": 3,
        "pos": 1
       },
@@ -1731,10 +1707,34 @@
        "pos": 1
       },
       {
-       "jugador": "Tomas Angel",
-       "equipo": "América de Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/56acd804-9421-4b6c-8c40-ed16661f0656",
+       "jugador": "Jairo Molina",
+       "equipo": "Boyacá Chicó F.C.",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0014_BOYACA-CHICO-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/5ee9336d-7039-4563-ac69-4ef13ff44193",
+       "goles": 3,
+       "pos": 1
+      },
+      {
+       "jugador": "Jonathan Perlaza",
+       "equipo": "Deportivo Pasto",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/IMG_7724.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/ee0e44e7-aed6-4d00-82cc-462561adf3d0",
+       "goles": 3,
+       "pos": 1
+      },
+      {
+       "jugador": "Fabricio Sanguinetti",
+       "equipo": "Internacional de Bogotá",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2026/01/Escudo-Internacional-de-Bogota.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/9d6fdc24-3af1-47b3-81fb-892d92704210",
+       "goles": 3,
+       "pos": 1
+      },
+      {
+       "jugador": "Pablo Urrutia",
+       "equipo": "Boca Juniors de Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0001_BOCA-JUNIORS-DE-CALI-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/77dc9178-e236-41ac-8f58-1ff05e067301",
        "goles": 3,
        "pos": 1
       }
