@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-09T06:57:22.314Z",
+   "actualizado": "2026-12-09T07:57:42.829Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -1127,7 +1127,7 @@
        "pos": 10
       }
      ],
-     "mas": 8
+     "mas": 9
     }
    ]
   },
