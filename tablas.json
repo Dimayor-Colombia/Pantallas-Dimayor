@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-10T03:18:02.751Z",
+   "actualizado": "2026-12-10T06:18:50.108Z",
    "bloques": [
     {
      "tipo": "posiciones",
@@ -1071,12 +1071,20 @@
        "pos": 3
       },
       {
+       "jugador": "Franco Fagundez",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/f60a772e-8049-4d77-a982-33c0ed69bf60",
+       "goles": 9,
+       "pos": 4
+      },
+      {
        "jugador": "Alfredo Morelos",
        "equipo": "Atlético Nacional",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c151447f-93fd-4a57-a968-ec240a5cd9b9",
        "goles": 8,
-       "pos": 4
+       "pos": 5
       },
       {
        "jugador": "Lautaro Bustos",
@@ -1084,15 +1092,7 @@
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/fc731dba-069e-4108-82e0-5ee68cd727ae",
        "goles": 8,
-       "pos": 4
-      },
-      {
-       "jugador": "Franco Fagundez",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/f60a772e-8049-4d77-a982-33c0ed69bf60",
-       "goles": 8,
-       "pos": 4
+       "pos": 5
       },
       {
        "jugador": "Andres Sarmiento",
@@ -1111,23 +1111,23 @@
        "pos": 7
       },
       {
+       "jugador": "Hugo Rodallega",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/a11eb3bd-8b0c-4e70-bed7-ceb9cf73fd39",
+       "goles": 7,
+       "pos": 7
+      },
+      {
        "jugador": "Andres Rodriguez",
        "equipo": "Deportivo Cali",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/d9d10efa-bed8-4a1b-8583-38a15004c439",
        "goles": 7,
        "pos": 7
-      },
-      {
-       "jugador": "Andres Renteria",
-       "equipo": "Jaguares F.C.",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0012_JAGUARES-FC-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/d24c0f77-085b-4c2a-93b9-18a2b994c1bb",
-       "goles": 6,
-       "pos": 10
       }
      ],
-     "mas": 9
+     "mas": 0
     }
    ]
   },
@@ -1767,7 +1767,7 @@
    "id": "superliga",
    "competicion": "Super LIga Betplay 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-10T03:18:10.914Z",
+   "actualizado": "2026-12-10T06:18:59.954Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1828,10 +1828,10 @@
        "pos": 1
       },
       {
-       "jugador": "Teofilo Gutierrez",
-       "equipo": "Junior F.C.",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/ESCUDO-JUNIOR-SIN-ESTRELLAS-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/936f6631-c1f9-47b6-a0a5-8d844103a17b",
+       "jugador": "Ewil Murillo",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/6c5c09fa-2482-4c93-9b21-f9c7c7e1287f",
        "goles": 1,
        "pos": 2
       },
@@ -1844,10 +1844,10 @@
        "pos": 2
       },
       {
-       "jugador": "Ewil Murillo",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/6c5c09fa-2482-4c93-9b21-f9c7c7e1287f",
+       "jugador": "Teofilo Gutierrez",
+       "equipo": "Junior F.C.",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/ESCUDO-JUNIOR-SIN-ESTRELLAS-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/936f6631-c1f9-47b6-a0a5-8d844103a17b",
        "goles": 1,
        "pos": 2
       }
