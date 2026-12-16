@@ -1315,7 +1315,7 @@
    "id": "femenina",
    "competicion": "Liga Femenina 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-14T23:48:50.786Z",
+   "actualizado": "2026-12-16T02:52:59.864Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1400,18 +1400,18 @@
        "pos": 3
       },
       {
-       "jugador": "Genesis Florez",
-       "equipo": "América de Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e5bc9bf5-a2a8-4aa1-8097-765155ca27bb",
-       "goles": 10,
-       "pos": 5
-      },
-      {
        "jugador": "Ysaura Viso",
        "equipo": "Independiente Santa Fe",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c7f8bb52-68c6-457c-9730-091234955686",
+       "goles": 10,
+       "pos": 5
+      },
+      {
+       "jugador": "Genesis Florez",
+       "equipo": "América de Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/e5bc9bf5-a2a8-4aa1-8097-765155ca27bb",
        "goles": 10,
        "pos": 5
       },
@@ -1432,18 +1432,18 @@
        "pos": 8
       },
       {
-       "jugador": "Melanin Aponza",
-       "equipo": "Deportivo Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/02d6c9ca-e706-4398-8b36-ecb363a21bde",
-       "goles": 7,
-       "pos": 9
-      },
-      {
        "jugador": "Luiza Montaño",
        "equipo": "Internacional F.C. de Palmira",
        "logo": "https://dimayor.com.co/wp-content/uploads/2026/11/NUEVO-LOGO-INTERNACIONAL-PALMIRA-FINAL_1.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/dddc7822-186e-49e0-a23d-dd8d9260bdbc",
+       "goles": 7,
+       "pos": 9
+      },
+      {
+       "jugador": "Melanin Aponza",
+       "equipo": "Deportivo Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/02d6c9ca-e706-4398-8b36-ecb363a21bde",
        "goles": 7,
        "pos": 9
       }
@@ -1456,7 +1456,7 @@
    "id": "copa",
    "competicion": "Copa Betplay Dimayor 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-15T21:55:50.148Z",
+   "actualizado": "2026-12-16T02:53:02.492Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1474,11 +1474,11 @@
          "fecha": "2026-12-15 19:30",
          "dia": "MAR 15 DIC",
          "hora": "19:30",
-         "estado": "prog",
-         "texto": "vs",
+         "estado": "fin",
+         "texto": "",
          "casa": "a",
-         "ga": null,
-         "gb": null,
+         "ga": 1,
+         "gb": 0,
          "pa": null,
          "pb": null
         },
@@ -1496,11 +1496,11 @@
          "pb": null
         }
        ],
-       "ga": 0,
+       "ga": 1,
        "gb": 0,
        "pa": null,
        "pb": null,
-       "estado": "prog",
+       "estado": "curso",
        "ganador": null
       }
      ]
