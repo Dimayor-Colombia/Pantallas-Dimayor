@@ -4,7 +4,7 @@
    "id": "liga",
    "competicion": "LIGA BETPLAY DIMAYOR II 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-17T11:00:25.620Z",
+   "actualizado": "2026-12-17T19:02:49.493Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -945,8 +945,16 @@
        "equipo": "Independiente Santa Fe",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/f60a772e-8049-4d77-a982-33c0ed69bf60",
-       "goles": 9,
+       "goles": 10,
        "pos": 4
+      },
+      {
+       "jugador": "Lautaro Bustos",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/fc731dba-069e-4108-82e0-5ee68cd727ae",
+       "goles": 9,
+       "pos": 5
       },
       {
        "jugador": "Alfredo Morelos",
@@ -954,15 +962,7 @@
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/c151447f-93fd-4a57-a968-ec240a5cd9b9",
        "goles": 8,
-       "pos": 5
-      },
-      {
-       "jugador": "Lautaro Bustos",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/fc731dba-069e-4108-82e0-5ee68cd727ae",
-       "goles": 8,
-       "pos": 5
+       "pos": 6
       },
       {
        "jugador": "Dayro Moreno",
@@ -970,7 +970,15 @@
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0001_ONCE-CALDAS-DAF-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/5148ef72-d00b-48c2-aa5b-4741b25cc7c7",
        "goles": 8,
-       "pos": 5
+       "pos": 6
+      },
+      {
+       "jugador": "Hugo Rodallega",
+       "equipo": "Independiente Santa Fe",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/a11eb3bd-8b0c-4e70-bed7-ceb9cf73fd39",
+       "goles": 8,
+       "pos": 6
       },
       {
        "jugador": "Andres Sarmiento",
@@ -978,15 +986,7 @@
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0015_ATLETICO-NACIONAL-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/7dd219a6-e002-4121-85f9-6abd2507879e",
        "goles": 7,
-       "pos": 8
-      },
-      {
-       "jugador": "Hugo Rodallega",
-       "equipo": "Independiente Santa Fe",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0007_INDEPENDIENTE-SANTA-FE-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/a11eb3bd-8b0c-4e70-bed7-ceb9cf73fd39",
-       "goles": 7,
-       "pos": 8
+       "pos": 9
       },
       {
        "jugador": "Andres Rodriguez",
@@ -994,7 +994,7 @@
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0012_DEPORTIVO-CALI-5.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/d9d10efa-bed8-4a1b-8583-38a15004c439",
        "goles": 7,
-       "pos": 8
+       "pos": 9
       }
      ],
      "mas": 0
