@@ -1456,7 +1456,7 @@
    "id": "copa",
    "competicion": "Copa Betplay Dimayor 2026",
    "fuente": "dimayor.com.co",
-   "actualizado": "2026-12-21T07:41:33.044Z",
+   "actualizado": "2026-12-21T15:43:58.938Z",
    "bloques": [
     {
      "tipo": "cruce",
@@ -1509,10 +1509,10 @@
      "tipo": "goleadores",
      "filas": [
       {
-       "jugador": "Tomas Angel",
-       "equipo": "América de Cali",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/56acd804-9421-4b6c-8c40-ed16661f0656",
+       "jugador": "Jose Lloreda",
+       "equipo": "Deportes Quindío",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0014_DEPORTES-QUINDIO-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/eadc71fa-0979-445b-8fce-b088faa6139a",
        "goles": 3,
        "pos": 1
       },
@@ -1533,14 +1533,6 @@
        "pos": 1
       },
       {
-       "jugador": "Jose Lloreda",
-       "equipo": "Deportes Quindío",
-       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0014_DEPORTES-QUINDIO-5.png",
-       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/eadc71fa-0979-445b-8fce-b088faa6139a",
-       "goles": 3,
-       "pos": 1
-      },
-      {
        "jugador": "Darwin Lopez",
        "equipo": "Jaguares F.C.",
        "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p-copia_0012_JAGUARES-FC-5.png",
@@ -1553,6 +1545,14 @@
        "equipo": "Alianza Valledupar F.C.",
        "logo": "https://dimayor.com.co/wp-content/uploads/2026/01/Alianza-fx-4.png",
        "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/ac3f917a-01a1-4a2d-9e6f-2d93151f48f5",
+       "goles": 3,
+       "pos": 1
+      },
+      {
+       "jugador": "Tomas Angel",
+       "equipo": "América de Cali",
+       "logo": "https://dimayor.com.co/wp-content/uploads/2025/11/escudos-1080p_0017_Objeto-inteligente-vectorial-5.png",
+       "foto": "https://dimayor.com.co/wp-json/dimayor/v1/image/56acd804-9421-4b6c-8c40-ed16661f0656",
        "goles": 3,
        "pos": 1
       },
